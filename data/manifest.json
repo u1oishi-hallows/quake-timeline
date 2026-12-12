@@ -12984,14 +12984,14 @@
   },
   "2026-12": {
    "file": "events/2026/2026-12.csv",
-   "rows": 3058,
-   "bytes": 155646,
+   "rows": 7443,
+   "bytes": 377509,
    "src": {
-    "P": 3057,
-    "Q": 1
+    "P": 7437,
+    "Q": 6
    },
    "first": "2026-12-01T00:01:50.1",
-   "last": "2026-12-05T01:25"
+   "last": "2026-12-13T01:29"
   }
  },
  "days": {
@@ -214360,18 +214360,86 @@
    "felt_joined": 6,
    "felt_only_in_shindo": 0,
    "rows": 837,
-   "fetched": "2026-12-05T19:55:13+09:00"
+   "fetched": "2026-12-13T02:01:39+09:00"
   },
   "2026-12-04": {
    "src": "P",
-   "intensity": "pending",
+   "intensity": "ok",
+   "felt": 4,
+   "felt_joined": 4,
+   "felt_only_in_shindo": 0,
    "rows": 710,
-   "fetched": "2026-12-05T19:55:15+09:00"
+   "fetched": "2026-12-13T02:01:41+09:00"
   },
   "2026-12-05": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 2,
+   "felt_joined": 2,
+   "felt_only_in_shindo": 0,
+   "rows": 781,
+   "fetched": "2026-12-13T02:01:42+09:00"
+  },
+  "2026-12-06": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 8,
+   "felt_joined": 8,
+   "felt_only_in_shindo": 0,
+   "rows": 646,
+   "fetched": "2026-12-13T02:01:44+09:00"
+  },
+  "2026-12-07": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 6,
+   "felt_joined": 6,
+   "felt_only_in_shindo": 0,
+   "rows": 635,
+   "fetched": "2026-12-13T02:01:47+09:00"
+  },
+  "2026-12-08": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 2,
+   "felt_joined": 2,
+   "felt_only_in_shindo": 0,
+   "rows": 549,
+   "fetched": "2026-12-13T02:01:48+09:00"
+  },
+  "2026-12-09": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 5,
+   "felt_joined": 5,
+   "felt_only_in_shindo": 0,
+   "rows": 589,
+   "fetched": "2026-12-13T02:01:50+09:00"
+  },
+  "2026-12-10": {
+   "src": "P",
+   "intensity": "ok",
+   "felt": 3,
+   "felt_joined": 3,
+   "felt_only_in_shindo": 0,
+   "rows": 608,
+   "fetched": "2026-12-13T02:01:52+09:00"
+  },
+  "2026-12-11": {
+   "src": "P",
+   "intensity": "pending",
+   "rows": 572,
+   "fetched": "2026-12-13T02:01:55+09:00"
+  },
+  "2026-12-12": {
    "src": "Q",
-   "rows": 1,
-   "fetched": "2026-12-05T19:54:55+09:00"
+   "rows": 4,
+   "fetched": "2026-12-13T02:01:36+09:00"
+  },
+  "2026-12-13": {
+   "src": "Q",
+   "rows": 2,
+   "fetched": "2026-12-13T02:01:36+09:00"
   }
  },
  "years": {
@@ -216072,17 +216140,39 @@
     "removed": 630,
     "added": 630
    }
+  },
+  {
+   "day": "2026-12-05",
+   "at": "2026-12-13T02:01:36+09:00",
+   "src": "Q",
+   "before": 1,
+   "after": 2,
+   "changed": {
+    "removed": 0,
+    "added": 1
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "at": "2026-12-13T02:01:41+09:00",
+   "src": "P",
+   "before": 710,
+   "after": 710,
+   "changed": {
+    "removed": 710,
+    "added": 710
+   }
   }
  ],
  "errors": [],
- "updated": "2026-12-05T19:55:15+09:00",
+ "updated": "2026-12-13T02:01:55+09:00",
  "recent": {
-  "fetched": "2026-12-05T19:54:55+09:00",
-  "rows": 266,
-  "days_put": 5,
+  "fetched": "2026-12-13T02:01:36+09:00",
+  "rows": 259,
+  "days_put": 9,
   "dropped": {
-   "地震の震源ではない情報（遠地地震に関する情報）": 1,
-   "地震の震源ではない情報（南海トラフ地震関連解説情報）": 1
+   "地震の震源ではない情報（南海トラフ地震関連解説情報）": 1,
+   "地震の震源ではない情報（遠地地震に関する情報）": 1
   }
  }
 }
